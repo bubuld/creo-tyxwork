@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creo 参数化建模"
+  short_description: "从空白仿建或修改原生零件，核对特征树、几何尺寸和再生成果"
+  default_prompt: "用 $creo-tyxwork 按附件的原生特征顺序完成这次 Creo 仿建或改款。"
